@@ -1,0 +1,15 @@
+- [ ] Rethink components base and usage
+- [ ] Add helpers
+- [ ] Clean & Comment code (tasks, tests,...)
+- [ ] Add all test deep needed (chai.expect, sinon, ...)
+- [ ] Split dep and dev-dep 
+- [ ] Check sourcemaps
+- [ ] Refine generator's end
+- [ ] Add mixins
+- [ ] Add Wireframe options based on Bootsketch
+- [ ] Add version control and alert
+- [ ] Add "update" subgenerators
+- [ ] Add angular option and think to match it with handlebars components
+- [ ] Add Capistrano or Shipit option and basic deploy recipes
+- [ ] Fix Fabricator errors break gulp
+- [ ] Add proper notification system
