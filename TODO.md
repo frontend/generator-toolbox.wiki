@@ -2,7 +2,8 @@
 - [ ] Add helpers
 - [ ] Clean & Comment code (tasks, tests,...)
 - [ ] Add all test deep needed (chai.expect, sinon, ...)
-- [ ] Split dep and dev-dep 
+- [ ] Split dep and dev-dep
+- [ ] NPM only (remove Bower)
 - [ ] Check sourcemaps
 - [ ] Refine generator's end
 - [ ] Add mixins
