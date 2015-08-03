@@ -3,7 +3,7 @@
 - [ ] Clean & Comment code (tasks, tests,...)
 - [ ] Add all test deep needed (chai.expect, sinon, ...)
 - [ ] Split dep and dev-dep
-- [ ] NPM only (remove Bower)
+- [x] NPM only (remove Bower) -> [4c5f0b1](https://github.com/frontend/generator-toolbox/commit/4c5f0b1d7c75d76ac05c8d4ba7b5edd62b5836ab)
 - [ ] Check sourcemaps
 - [ ] Refine generator's end
 - [ ] Add mixins
