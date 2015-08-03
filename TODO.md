@@ -1,4 +1,4 @@
-- [ ] Rethink components base and usage
+- [x] Rethink components base and usage
 - [ ] Add helpers
 - [ ] Clean & Comment code (tasks, tests,...)
 - [ ] Add all test deep needed (chai.expect, sinon, ...)
