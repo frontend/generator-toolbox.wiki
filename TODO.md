@@ -1,4 +1,4 @@
-- [x] Rethink components base and usage
+- [x] Rethink components base and usage -> [0f90902](https://github.com/frontend/generator-toolbox/commit/0f90902335ad12717c0267c55cedcb2b8b82b224)
 - [ ] Add helpers
 - [ ] Clean & Comment code (tasks, tests,...)
 - [ ] Add all test deep needed (chai.expect, sinon, ...)
