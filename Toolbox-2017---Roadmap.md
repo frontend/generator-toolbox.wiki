@@ -12,17 +12,16 @@ Only the essential will remain inside the projects; **styles** (Sass), **scripts
 ## Generator updates
 As described earlier, all tasks will be externalized out of the generator’s template. If possible, a new task to update 2016+ projects will be added or, at least, a documented workflow to achieve it. **A more HTTP2/modern file structure will appear** with something like :
 ```
-.
-└── assets
-    └── components
-        ├── atoms
-        │   └── button
-        │       ├── button.scss
-        │       ├── button.twig
-        │       ├── button_danger.twig
-        │       └── button.yml
-        ├── mollecules
-        └── ...
+assets
+  └── components
+      ├── atoms
+      │   └── button
+      │       ├── button.scss
+      │       ├── button.twig
+      │       ├── button_danger.twig
+      │       └── button.yml
+      ├── mollecules
+      └── ...
 ```
 
 ## Documentation
