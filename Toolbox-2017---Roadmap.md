@@ -25,4 +25,4 @@ assets
 ```
 
 ## Documentation
-After a year without any documentation, we will finally create in a dedicated *gh-pages*.
+After a year without any documentation, we will finally create one in a dedicated *gh-pages*.
