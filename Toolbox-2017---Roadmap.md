@@ -13,4 +13,4 @@ Only the essential will remain inside the projects; **styles** (Sass), **scripts
 As described earlier, all tasks will be externalized out of the generator’s template. If possible, a new task to update 2016+ projects will be added or, at least, a documented workflow to achieve it. A more HTTP2/modern file structure will appear with something like `assets/components/atoms/button/[button.scss, button.twig, button-danger.twig, button.yml]`
 
 ## Documentation
-After a year without any documentation, we will finally create one inside the `antistatique/doc` repository.
+After a year without any documentation, we will finally create in a dedicated *gh-pages*.
